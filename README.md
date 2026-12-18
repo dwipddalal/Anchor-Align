@@ -1,4 +1,4 @@
-# Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment
+# Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment [ICLR 2027]
 
 
 [**🌐 Project Page**](https://anchoralignvla.github.io/) &nbsp;•&nbsp; [📄 Paper (arXiv)](https://arxiv.org/abs/2607.13429) &nbsp;•&nbsp; [🤗 Checkpoints (HuggingFace)](https://huggingface.co/Dwipz/Anchor-Align) &nbsp;•&nbsp; [🎬 Videos](https://anchoralignvla.github.io/#demo) &nbsp;•&nbsp; [🔬 Reproduce](REPRODUCE.md)
